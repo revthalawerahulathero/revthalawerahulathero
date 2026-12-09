@@ -1,41 +1,45 @@
 <div align="center">
 
-# Hi, I'm Thalawe Rahula Thero 👋
+<!-- Animated Cyber Wave Header -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:040711,45:0F172A,100:0284C7&height=200&section=header&text=THALAWE%20RAHULA%20THERO&fontSize=36&fontColor=38BDF8&fontAlignY=34&desc=CYBER%20SECURITY%20%7C%20SOFTWARE%20ENGINEERING%20%7C%20FULL-STACK%20DEVELOPER&descAlignY=58&descAlign=50" width="100%" alt="Cyber Security Banner" />
 
-<!-- Typing Animation Subtitle -->
+<!-- 6-Line Auto-Play Typing Animation -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=Software+Engineering+Student;Java+%26+Full-Stack+Developer;Building+Real-World+Web+Solutions" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=850&color=22D3EE&center=true&vCenter=true&width=760&lines=%24+init+security_profile.sh+%3A+Cyber+Security+%26+Defense+Learner;%24+scan+domains+%3A+Network+Security%2C+Cloud+Security+%26+Cryptography;%24+inspect+dev_stack+%3A+Java%2C+HTML5%2C+CSS3%2C+JS%2C+TS+%26+MySQL;%24+status+hnd+%3A+Pearson+BTEC+HND+in+Digital+Technologies+(Cyber+Security);%24+status+icm+%3A+ICM+-+iCET+Certified+Master+-+Software+Engineering;%24+status+ousl+%3A+Advanced+Certificate+in+Social+Sciences+(2+Years+-+2027%2F2028)" alt="Typing SVG" />
 </a>
 
-<br/>
+<br/><br/>
 
-<!-- Profile Views Counter -->
-<img src="https://komarev.com/ghpvc/?username=revthalawerahulathero&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile Views" />
+<!-- Badges & Counters -->
+<img src="https://komarev.com/ghpvc/?username=revthalawerahulathero&label=PROFILE%20VIEWS&color=0284C7&style=for-the-badge" alt="Profile Views" />
+<img src="https://img.shields.io/badge/DOMAIN-CYBER%20SECURITY-040711?style=for-the-badge&logo=shield9&logoColor=38BDF8" alt="Cyber Security" />
+<img src="https://img.shields.io/badge/MODE-DEFENSIVE%20%26%20BUILDING-040711?style=for-the-badge&logo=hackthebox&logoColor=22C55E" alt="Defensive & Building" />
+<img src="https://img.shields.io/badge/SYSTEMS-LINUX%20%26%20WEB-040711?style=for-the-badge&logo=linux&logoColor=FACC15" alt="Linux & Web" />
 
 </div>
 
 ---
 
-### 🧠 About Me
+### 🛡️ Executive Summary & Academic / Vocational Journey
 
-I am a dedicated software engineering learner and technology enthusiast focused on building clean, practical, and scalable web applications while strengthening my foundations in cyber security and social sciences. I combine hands-on development practice with structured academic and vocational training to turn ideas into real-world digital solutions.
+I am a technology and cyber security learner focused on understanding how systems work, strengthening defensive security practices, and building clean, reliable full-stack software solutions. My academic and vocational training brings together **Cyber Security**, **Software Engineering**, **Information and Communication Technology**, and **Social Sciences** to build strong technical and analytical foundations.
 
-* 💻 **What I Build:** Responsive websites, web applications, e-commerce storefronts, and management systems
-* ⚙️ **Technical Skills:** Java, HTML5, CSS3, JavaScript, TypeScript, and MySQL
-* 🛡️ **Cyber Security & Digital Tech:** Following the **Pearson BTEC HND in Digital Technologies (Cyber Security)** at ESOFT — covering Cyber Security, Cloud Security & Cryptography, Information Security Management, Networking, and Programming
-* 🎓 **Software Development:** Training in [Software Development at iCET](https://icet.lk/software-development-course-university-students/)
-* 📜 **ICT Qualification:** Completed [International Diploma in Information & Communication Technology at ICBT](https://icbt.lk/courses/international-diploma-in-information-communication-technology/)
-* 🌍 **Higher Studies:** Studying **Social Sciences** at **The Open University of Sri Lanka (OUSL)**
+* **Pearson BTEC HND in Digital Technologies (Cyber Security) — ESOFT:** Pursuing the Pearson BTEC HND in Digital Technologies (Cyber Security) at ESOFT, focusing on cyber security, cloud security, applied cryptography, information security management, and networking.
+* **NVQ Level 3 ICT — VTC Dehiwala:** Completed training in NVQ Level 3 ICT at VTC Dehiwala.
+* **International Diploma in Information & Communication Technology (OTHM UK Level 3) — ICBT Campus:** Completed the International Diploma in Information & Communication Technology (OTHM UK Level 3) at ICBT Campus 🎉
+* **ICM - iCET Certified Master - Software Engineering — iCET (Institute of Computer Engineering Technology):** Following the ICM - iCET Certified Master - Software Engineering programme at iCET (Institute of Computer Engineering Technology).
+* **Advanced Certificate in Social Sciences (2 Years, 2027/2028) — The Open University of Sri Lanka (Colombo):** Following the Advanced Certificate in Social Sciences (2 Years, 2027/2028-1) programme at The Open University of Sri Lanka (Colombo).
+
 ---
 
-### 🌐 Connect with Me
+### 🌐 Connect & Reach Out
 
-<p align="left">
+<div align="left">
   <a href="mailto:revthalawerahulathero@gmail.com">
-    <img src="https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+    <img src="https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
   <a href="https://www.linkedin.com/in/rev-thalawe-rahula-thero-0a8913420" target="_blank">
-    <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://wa.me/94770739557" target="_blank">
     <img src="https://img.shields.io/badge/WHATSAPP-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
@@ -43,47 +47,71 @@ I am a dedicated software engineering learner and technology enthusiast focused 
   <a href="https://www.facebook.com/share/1Bcpk94PDc/" target="_blank">
     <img src="https://img.shields.io/badge/FACEBOOK-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
   </a>
-</p>
+</div>
 
 ---
 
-### 🛠️ Tech Stack
-
-#### Frontend
-<p align="left">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" />
-</p>
-
-#### Backend & Database
-<p align="left">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/REST_API-02569B?style=for-the-badge&logo=fastapi&logoColor=white" />
-</p>
-
-#### Tools & Platforms
-<p align="left">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
-  <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellij-idea&logoColor=white" />
-</p>
-
----
-
-### ⚡ GitHub Stats & Coding Activity
+### 🧩 Cyber Security, Software & Technical Stack
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=revthalawerahulathero&show_icons=true&theme=github_dark&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=revthalawerahulathero&layout=compact&theme=github_dark&hide_border=true" />
+
+<img src="https://skillicons.dev/icons?i=linux,java,js,ts,html,css,mysql,git,github,vscode,idea,docker&theme=dark" alt="Skill Icons" />
+
 </div>
 
 <br/>
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=revthalawerahulathero&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
-</div>
+| Pillar | Core Focus & Technologies |
+| :--- | :--- |
+| **🔐 Cyber & Cloud Security** | Network & System Defense • Cloud Security • Applied Cryptography • Information Security Management • Threat & Risk Awareness |
+| **💻 Software & Web Engineering** | Java • HTML5 • CSS3 • JavaScript • TypeScript • MySQL • Web Applications & Management Systems |
+| **🖥️ Operating Systems & Tools** | Linux • Git • GitHub • VS Code • IntelliJ IDEA |
+
+---
+
+### 📂 Expandable Cyber Security & Engineering Modules
+
+<details>
+<summary><b>🔐 Cyber Security & Cloud Security Pillars</b></summary>
+<br/>
+
+* **Network & System Security:** Understanding network traffic, protocols, access control, and host/system hardening concepts.
+* **Applied Cryptography & Cloud Defense:** Exploring encryption principles, data integrity, cloud security controls, and secure data handling.
+* **Information Security Management:** Risk awareness, security governance, policy mindset, and defensive architecture thinking.
+
+</details>
+
+<details>
+<summary><b>💻 Software Engineering & Application Development</b></summary>
+<br/>
+
+* **Full-Stack & Web Solutions:** Developing responsive web pages, web applications, e-commerce storefronts, and management portals.
+* **Database & Logic Design:** Structured relational database design with MySQL and clean modular programming in Java, JavaScript, and TypeScript.
+* **Security-Minded Coding:** Applying clean input handling, structured validation, and maintainable code practices.
+
+</details>
+
+<details>
+<summary><b>🚀 Learning Roadmap & Technical Goals</b></summary>
+<br/>
+
+* Advance practical skills across **Pearson BTEC HND in Digital Technologies (Cyber Security)** and **ICM - iCET Certified Master - Software Engineering**.
+* Complete remaining academic and vocational milestones while building real-world projects in public repositories.
+* Strengthen cyber security lab practice, system troubleshooting, and software engineering architecture.
+
+</details>
+
+---
+
+### 🎯 Cyber Security & Engineering Highlights
+
+| Focus Area | What I'm Building & Mastering |
+| :--- | :--- |
+| **🛡️ Defensive Security** | System hardening, network & cloud security concepts, applied cryptography, and security governance |
+| **⚙️ Full-Stack & Logic** | Clean Java, web, and database-backed applications with structured workflows |
+| **📚 Multi-Disciplinary Growth** | Combining Cyber Security, Software Engineering, ICT, and Social Sciences for practical problem solving |
+
+<br/>
+
+<!-- Animated Cyber Footer Wave -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0284C7,55:0F172A,100:040711&height=120&section=footer" width="100%" alt="Footer Banner" />
