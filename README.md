@@ -1,16 +1,21 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**revthalawerahulathero/revthalawerahulathero** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi 👋, I'm Thalawe Rahula Thero
 
-Here are some ideas to get you started:
+### Tech Enthusiast & Developer | Java & Full-Stack Explorer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Crafting logical solutions with Java & Full-Stack technologies. Always learning, always building. 🚀
+
+</div>
+
+---
+
+### 🛠️ Languages & Tools
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,html,css,js,mysql,git,github,vscode" />
+</p>
+
+### 📊 GitHub Stats
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=revthalawerahulathero&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
+</p>
