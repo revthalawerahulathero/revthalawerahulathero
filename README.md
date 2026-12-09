@@ -18,13 +18,13 @@
 
 ### 🧠 About Me
 
-I am a dedicated Software Engineering student and technology enthusiast focused on building logical, scalable, and user-centered web applications. I enjoy turning real-world ideas into clean, working software while continuously expanding my full-stack development skills.
+I am a dedicated software engineering learner and developer focused on building clean, practical, and scalable web applications. Combining formal ICT and software development training with hands-on coding experience, I turn ideas into real-world digital solutions.
 
-* 🎓 Following **Software Engineering (ICM)** at iCET & **Social Sciences** at OUSL
-* 💻 Building full-stack web applications, e-commerce storefronts, and management systems
-* ⚙️ Experienced with **Java, HTML5, CSS3, JavaScript, TypeScript, and MySQL**
-* 🌱 Currently exploring modern backend architectures, APIs, and cloud fundamentals
-* 🤝 Open to collaborative software projects and developer opportunities
+* 💻 **What I Build:** Responsive websites, web applications, e-commerce storefronts, and management systems
+* ⚙️ **Technical Skills:** Java, HTML5, CSS3, JavaScript, TypeScript, and MySQL
+* 🎓 **Software Development:** Training in [Software Development at iCET](https://icet.lk/software-development-course-university-students/)
+* 📜 **ICT Qualification:** Completed [International Diploma in Information & Communication Technology at ICBT](https://icbt.lk/courses/international-diploma-in-information-communication-technology/)
+* 🌱 **Continuous Growth:** Actively expanding full-stack engineering skills while studying Social Sciences at OUSL
 
 ---
 
