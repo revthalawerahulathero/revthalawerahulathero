@@ -18,14 +18,14 @@
 
 ### 🧠 About Me
 
-I am a dedicated software engineering learner and developer focused on building clean, practical, and scalable web applications. Combining formal ICT and software development training with hands-on coding experience, I turn ideas into real-world digital solutions.
+I am a dedicated software engineering learner and technology enthusiast focused on building clean, practical, and scalable web applications while strengthening my foundations in cyber security and social sciences. I combine hands-on development practice with structured academic and vocational training to turn ideas into real-world digital solutions.
 
 * 💻 **What I Build:** Responsive websites, web applications, e-commerce storefronts, and management systems
 * ⚙️ **Technical Skills:** Java, HTML5, CSS3, JavaScript, TypeScript, and MySQL
+* 🛡️ **Cyber Security & Digital Tech:** Following the **Pearson BTEC HND in Digital Technologies (Cyber Security)** at ESOFT — covering Cyber Security, Cloud Security & Cryptography, Information Security Management, Networking, and Programming
 * 🎓 **Software Development:** Training in [Software Development at iCET](https://icet.lk/software-development-course-university-students/)
 * 📜 **ICT Qualification:** Completed [International Diploma in Information & Communication Technology at ICBT](https://icbt.lk/courses/international-diploma-in-information-communication-technology/)
-* 🌱 **Continuous Growth:** Actively expanding full-stack engineering skills while studying Social Sciences at OUSL
-
+* 🌍 **Higher Studies:** Studying **Social Sciences** at **The Open University of Sri Lanka (OUSL)**
 ---
 
 ### 🌐 Connect with Me
